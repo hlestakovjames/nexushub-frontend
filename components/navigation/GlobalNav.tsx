@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 
 import NexusHubLogo from '@/components/brand/NexusHubLogo';
 import { corporateNavigation } from '@/config/navigation/context-navigation';
@@ -16,6 +17,39 @@ function isActivePath(pathname: string, href: string) {
 
 export default function GlobalNav() {
   const pathname = usePathname();
+  const [isMobileNavHidden, setIsMobileNavHidden] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    let previousY = window.scrollY;
+    let ticking = false;
+
+    const updateVisibility = () => {
+      const currentY = window.scrollY;
+      const scrollingDown = currentY > previousY;
+      const distance = Math.abs(currentY - previousY);
+      const isMobile = window.matchMedia('(max-width: 1279px)').matches;
+
+      if (!isMobile || currentY <= 24 || isMobileMenuOpen || document.activeElement?.closest('header')) {
+        setIsMobileNavHidden(false);
+      } else if (distance > 6) {
+        setIsMobileNavHidden(scrollingDown && currentY > 100);
+      }
+
+      previousY = currentY;
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateVisibility);
+        ticking = true;
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [isMobileMenuOpen]);
   const primaryNavigation = corporateNavigation.filter(
     (item) => item.href !== '/contact',
   );
@@ -24,7 +58,7 @@ export default function GlobalNav() {
   );
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/95 text-[#050B33] shadow-sm backdrop-blur-md">
+    <header className={`sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/95 text-[#050B33] shadow-sm backdrop-blur-md transition-transform duration-300 ease-out motion-reduce:transition-none xl:translate-y-0 ${isMobileNavHidden ? "-translate-y-full" : "translate-y-0"}`}>
       <div className="mx-auto grid min-h-[76px] max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-6 lg:px-8 xl:grid-cols-[auto_minmax(0,1fr)_auto] xl:gap-5">
         <Link
           href="/"
@@ -81,6 +115,7 @@ export default function GlobalNav() {
             <MobileGlobalNav
               contextLabel="Nexus Hub"
               contextItems={corporateNavigation}
+              onMenuOpenChange={setIsMobileMenuOpen}
             />
           </div>
         </div>
