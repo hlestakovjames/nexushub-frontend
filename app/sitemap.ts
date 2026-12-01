@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const baseUrl = 'https://nexushubgroup.vercel.app';
+const baseUrl = 'https://www.nexushubgroup.co.ke';
 
 const routes = [
   '/',
