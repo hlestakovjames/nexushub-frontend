@@ -149,12 +149,20 @@ export default function ProjectsPage() {
             combination of technology, business, media, and partnerships.
           </p>
 
-          <Link
-            href="/contact"
-            className="mt-8 inline-flex rounded-md bg-[#5FC9E6] px-6 py-3 text-sm font-semibold text-[#050A30] transition hover:opacity-90"
-          >
-            Start a Conversation
-          </Link>
+          <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+            <a
+              href="mailto:projects@nexushubgroup.co.ke"
+              className="inline-flex rounded-md bg-[#5FC9E6] px-6 py-3 text-sm font-semibold text-[#050A30] transition hover:opacity-90"
+            >
+              Email Our Projects Team
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex rounded-md border border-white/25 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#5FC9E6]"
+            >
+              General Enquiry
+            </Link>
+          </div>
         </div>
       </section>
     </main>
