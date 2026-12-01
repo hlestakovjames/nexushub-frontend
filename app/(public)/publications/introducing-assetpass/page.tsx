@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description: articleDescription,
     type: 'article',
     url: 'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
-    images: [{ url: 'https://raw.githubusercontent.com/hlestakovjames/nexushub-documentation/article-image/AssetPass%20Digital%20Workspace%20Dashboard.png', alt: 'AssetPass digital workspace dashboard' }],
+    images: [{ url: 'https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png', alt: 'AssetPass digital workspace dashboard' }],
   },
 };
 
@@ -56,7 +56,7 @@ export default function IntroducingAssetPassPage() {
       <section className="bg-[#050B33] px-6 pb-10 sm:pb-14" aria-label="AssetPass product visual">
         <figure className="mx-auto max-w-7xl overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/20">
           <img
-            src="https://raw.githubusercontent.com/hlestakovjames/nexushub-documentation/article-image/AssetPass%20Digital%20Workspace%20Dashboard.png"
+            src="https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png"
             alt="AssetPass digital workspace dashboard illustrating the platform's asset management environment"
             className="block h-auto w-full object-cover"
             width="1840"
