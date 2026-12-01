@@ -25,7 +25,7 @@ export default function SharePage() {
 
     setDetails({
       url: document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href ?? window.location.href.split('#')[0],
-      title: document.title || 'Nexus Hub',
+      title: document.querySelector('h1')?.textContent?.trim() || document.title || 'Nexus Hub',
       description,
     });
   }, []);
