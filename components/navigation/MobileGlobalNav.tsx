@@ -2,13 +2,14 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import type { ContextNavigationItem } from '@/config/navigation/context-navigation';
 
 type MobileGlobalNavProps = {
   contextLabel: string;
   contextItems: ContextNavigationItem[];
+  onMenuOpenChange?: (isOpen: boolean) => void;
 };
 
 function isActivePath(pathname: string, href: string) {
@@ -20,9 +21,14 @@ function isActivePath(pathname: string, href: string) {
 export default function MobileGlobalNav({
   contextLabel,
   contextItems,
+  onMenuOpenChange,
 }: MobileGlobalNavProps) {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    onMenuOpenChange?.(isOpen);
+  }, [isOpen, onMenuOpenChange]);
 
   const closeMenu = () => setIsOpen(false);
 
