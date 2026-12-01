@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { Check, Copy, Facebook, Linkedin, MessageCircle, Share2 } from 'lucide-react';
+import { Check, Copy, MessageCircle, Share2 } from 'lucide-react';
 
 type ShareDetails = {
   url: string;
@@ -130,7 +130,7 @@ export default function SharePage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-[#050B33] transition hover:border-[#0A66C2]"
             >
-              <Linkedin size={16} aria-hidden="true" /> LinkedIn
+              <span aria-hidden="true" className="flex h-4 w-4 items-center justify-center rounded-[2px] bg-[#0A66C2] text-[11px] font-black leading-none text-white">in</span> LinkedIn
             </a>
             <a
               href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
@@ -138,7 +138,7 @@ export default function SharePage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-[#050B33] transition hover:border-[#1877F2]"
             >
-              <Facebook size={16} aria-hidden="true" /> Facebook
+              <span aria-hidden="true" className="flex h-4 w-4 items-end justify-center overflow-hidden rounded-[2px] bg-[#1877F2] text-[17px] font-black leading-[15px] text-white">f</span> Facebook
             </a>
             <a
               href={`https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`}
