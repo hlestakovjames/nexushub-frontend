@@ -106,7 +106,13 @@ export default function Footer() {
               <li>
                 <a href="mailto:info@nexushubgroup.co.ke" className={`flex items-start gap-3 ${linkClass}`}>
                   <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
-                  <span className="break-all">nexushubkenya@gmail.com</span>
+                  <span className="break-all">info@nexushubgroup.co.ke</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:support@nexushubgroup.co.ke" className={`flex items-start gap-3 ${linkClass}`}>
+                  <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
+                  <span className="break-all">support@nexushubgroup.co.ke</span>
                 </a>
               </li>
             </ul>
