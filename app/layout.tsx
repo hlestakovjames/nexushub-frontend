@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://nexushubgroup.vercel.app'),
+  metadataBase: new URL('https://www.nexushubgroup.co.ke'),
   title: {
     default: 'Nexus Hub | Technology, Innovation & Enterprise',
     template: '%s | Nexus Hub',
