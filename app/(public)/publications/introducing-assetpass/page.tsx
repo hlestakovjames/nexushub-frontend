@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function IntroducingAssetPassPage() {
   return (
     <main className="min-h-screen bg-white text-[#050B33]">
-      <header className="border-b border-slate-200 bg-[#050B33] text-white">
+      <header className="bg-[#050B33] text-white">
         <div className="mx-auto max-w-5xl px-6 pb-16 pt-10 lg:px-8 lg:pb-20">
           <Link
             href="/publications"
