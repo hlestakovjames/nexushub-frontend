@@ -109,15 +109,18 @@ export default function PublicationsPage() {
                   Read the article <ArrowUpRight size={17} aria-hidden="true" />
                 </Link>
               </div>
-              <div className="rounded-2xl border border-white/15 bg-white/[0.06] p-6">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#4FDCE8]">
-                  Featured platform
-                </p>
-                <p className="mt-3 text-2xl font-extrabold">AssetPass</p>
-                <p className="mt-3 text-sm leading-7 text-white/70">
-                  A closer look at the platform's approach to asset identity, accountability, lifecycle visibility
-                  and responsible asset management.
-                </p>
+              <div className="relative min-h-[260px] overflow-hidden rounded-2xl border border-white/15 bg-[#101B4B]">
+                <img
+                  src="https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png"
+                  alt="AssetPass digital workspace dashboard"
+                  className="absolute inset-0 h-full w-full object-cover"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#050B33]/90 via-[#050B33]/10 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-6">
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#4FDCE8]">Featured platform</p>
+                  <p className="mt-2 text-2xl font-extrabold">AssetPass</p>
+                </div>
               </div>
             </div>
           </div>
