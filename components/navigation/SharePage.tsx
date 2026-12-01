@@ -24,7 +24,7 @@ export default function SharePage() {
       'Explore technology, innovation, products, projects and insights from Nexus Hub.';
 
     setDetails({
-      url: window.location.href.split('#')[0],
+      url: document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href ?? window.location.href.split('#')[0],
       title: document.title || 'Nexus Hub',
       description,
     });
