@@ -30,6 +30,7 @@ const routes = [
   '/business/partnerships',
 
   '/projects',
+  '/publications/introducing-assetpass',
   '/blog',
   '/news',
 
