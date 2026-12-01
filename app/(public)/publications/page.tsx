@@ -89,6 +89,44 @@ export default function PublicationsPage() {
       </section>
 
       <section className="bg-white">
+        <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-[#050B33] text-white shadow-sm">
+            <div className="grid gap-8 p-8 sm:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center lg:p-12">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#4FDCE8]">
+                  Latest publication · Products & Innovation
+                </p>
+                <h2 className="mt-4 max-w-3xl text-3xl font-extrabold tracking-tight sm:text-4xl">
+                  Introducing AssetPass: Rethinking How We Manage Assets
+                </h2>
+                <p className="mt-5 max-w-2xl leading-8 text-white/75">
+                  Discover the digital asset lifecycle management platform being developed by
+                  Nexus Hub to connect asset identity, ownership, lifecycle management, intelligence
+                  and responsible asset exchange.
+                </p>
+                <Link
+                  href="/publications/introducing-assetpass"
+                  className="mt-7 inline-flex items-center gap-2 rounded-lg bg-[#4FDCE8] px-6 py-3 text-sm font-bold text-[#050B33] transition hover:bg-white"
+                >
+                  Read the article <ArrowUpRight size={17} aria-hidden="true" />
+                </Link>
+              </div>
+              <div className="rounded-2xl border border-white/15 bg-white/[0.06] p-6">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#4FDCE8]">
+                  Product status
+                </p>
+                <p className="mt-3 text-2xl font-extrabold">Prototype in development</p>
+                <p className="mt-3 text-sm leading-7 text-white/70">
+                  An introduction to the platform's current foundation and longer-term direction.
+                  Planned capabilities are distinguished from features already in the prototype.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
           <div className="max-w-3xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0A4DA8]">
