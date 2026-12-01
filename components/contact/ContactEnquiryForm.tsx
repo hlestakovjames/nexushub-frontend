@@ -33,7 +33,7 @@ export default function ContactEnquiryForm() {
       'Consent: The sender agrees that Nexus Hub may use the information provided to respond to this enquiry.',
     ].join('\\n');
 
-    const mailto = `mailto:nexushubkenya@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    const mailto = `mailto:info@nexushubgroup.co.ke?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
     window.location.href = mailto;
   }
 

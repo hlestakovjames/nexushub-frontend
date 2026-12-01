@@ -98,7 +98,7 @@ export default function ServicesPage() {
           <div className="mt-12 grid gap-7 lg:grid-cols-3">
             {services.map((service) => {
               const Icon = service.icon;
-              const mailto = `mailto:nexushubkenya@gmail.com?subject=${encodeURIComponent(service.emailSubject)}&body=${encodeURIComponent(service.emailBody)}`;
+              const mailto = `mailto:info@nexushubgroup.co.ke?subject=${encodeURIComponent(service.emailSubject)}&body=${encodeURIComponent(service.emailBody)}`;
               return (
                 <article key={service.id} className="flex h-full flex-col rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-8">
                   <div className="flex items-center justify-between">
@@ -129,7 +129,7 @@ export default function ServicesPage() {
           <div className="mt-12 space-y-7">
             {services.map((service) => {
               const Icon = service.icon;
-              const mailto = `mailto:nexushubkenya@gmail.com?subject=${encodeURIComponent(service.emailSubject)}&body=${encodeURIComponent(service.emailBody)}`;
+              const mailto = `mailto:info@nexushubgroup.co.ke?subject=${encodeURIComponent(service.emailSubject)}&body=${encodeURIComponent(service.emailBody)}`;
               return (
                 <article id={service.id} key={service.id} className="scroll-mt-28 grid gap-8 rounded-3xl border border-slate-200 p-7 sm:p-9 lg:grid-cols-[0.75fr_1.25fr] lg:p-10">
                   <div>

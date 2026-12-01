@@ -95,8 +95,8 @@ export default function TermsPage() {
             Questions about these Terms of Use can be directed to Nexus Hub
             through our <Link href="/contact">Contact page</Link> or by email
             at{' '}
-            <a href="mailto:nexushubkenya@gmail.com">
-              nexushubkenya@gmail.com
+            <a href="mailto:info@nexushubgroup.co.ke">
+              info@nexushubgroup.co.ke
             </a>
             .
           </p>

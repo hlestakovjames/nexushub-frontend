@@ -97,8 +97,8 @@ export default function PrivacyPage() {
           <p>
             For privacy-related enquiries, contact Nexus Hub through our{' '}
             <Link href="/contact">Contact page</Link> or email{' '}
-            <a href="mailto:nexushubkenya@gmail.com">
-              nexushubkenya@gmail.com
+            <a href="mailto:info@nexushubgroup.co.ke">
+              info@nexushubgroup.co.ke
             </a>
             .
           </p>
