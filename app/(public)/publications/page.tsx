@@ -54,11 +54,11 @@ export default function PublicationsPage() {
             Nexus Hub · Publications & Insights
           </p>
           <h1 className="mt-5 max-w-4xl text-4xl font-black leading-[1.08] tracking-tight sm:text-5xl lg:text-7xl">
-            Ideas, knowledge and perspectives worth sharing.
+            Ideas, knowledge and perspectives that move conversations forward.
           </h1>
           <p className="mt-7 max-w-3xl text-lg leading-8 text-white/75 sm:text-xl">
-            A space for research notes, practical explanations, informed perspectives and lessons
-            emerging from the work and interests of Nexus Hub.
+            The Nexus Hub publication platform for thoughtful analysis, practical knowledge and perspectives
+            on technology, business, innovation, creativity and connected systems.
           </p>
         </div>
       </section>
@@ -67,22 +67,21 @@ export default function PublicationsPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[0.8fr_1.2fr] lg:items-start lg:px-8 lg:py-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0A4DA8]">
-              Our editorial approach
+              The Nexus Hub editorial standard
             </p>
             <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Useful knowledge before promotion.
+              Insight that informs. Knowledge that empowers.
             </h2>
           </div>
           <div className="space-y-5 text-base leading-8 text-slate-600 sm:text-lg">
             <p>
-              Publications & Insights is intended to make ideas understandable, share what is being
-              learned and encourage thoughtful discussion. Content should be grounded in research,
-              practical experience or clearly identified analysis.
+              Nexus Hub Publications & Insights brings together articles, analysis and informed perspectives
+              that make complex ideas accessible and connect knowledge with practical understanding.
             </p>
             <p>
-              We aim to distinguish established facts from opinion, early exploration and future
-              possibilities. Where a subject involves technical or specialist claims, sources and
-              relevant limitations should be made clear.
+              Our editorial approach values clarity, evidence and context. We distinguish factual information
+              from opinion and interpretation, and identify sources and relevant limitations when
+              discussing technical or specialist subjects.
             </p>
           </div>
         </div>
@@ -100,9 +99,8 @@ export default function PublicationsPage() {
                   Introducing AssetPass: Rethinking How We Manage Assets
                 </h2>
                 <p className="mt-5 max-w-2xl leading-8 text-white/75">
-                  Discover the digital asset lifecycle management platform being developed by
-                  Nexus Hub to connect asset identity, ownership, lifecycle management, intelligence
-                  and responsible asset exchange.
+                  Explore AssetPass, Nexus Hub's digital asset lifecycle management platform, bringing together
+                  asset identity, ownership, lifecycle management, intelligence and responsible asset exchange.
                 </p>
                 <Link
                   href="/publications/introducing-assetpass"
@@ -113,12 +111,12 @@ export default function PublicationsPage() {
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/[0.06] p-6">
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#4FDCE8]">
-                  Product status
+                  Featured platform
                 </p>
-                <p className="mt-3 text-2xl font-extrabold">Prototype in development</p>
+                <p className="mt-3 text-2xl font-extrabold">AssetPass</p>
                 <p className="mt-3 text-sm leading-7 text-white/70">
-                  An introduction to the platform's current foundation and longer-term direction.
-                  Planned capabilities are distinguished from features already in the prototype.
+                  A closer look at the platform's approach to asset identity, accountability, lifecycle visibility
+                  and responsible asset management.
                 </p>
               </div>
             </div>
@@ -130,14 +128,14 @@ export default function PublicationsPage() {
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
           <div className="max-w-3xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#0A4DA8]">
-              Areas of exploration
+              Publication themes
             </p>
             <h2 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Connected themes across our areas of focus.
+              Perspectives across connected disciplines.
             </h2>
             <p className="mt-5 text-lg leading-8 text-slate-600">
-              These themes provide an editorial direction for future articles and research notes.
-              They are not a list of publications already released.
+              Our coverage reflects the connected disciplines, questions and practical challenges that shape
+              the work of Nexus Hub.
             </p>
           </div>
 
@@ -148,7 +146,7 @@ export default function PublicationsPage() {
                 <article key={theme.number} className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm sm:p-8">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-extrabold tracking-[0.16em] text-[#0A4DA8]">
-                      THEME {theme.number}
+                      TOPIC {theme.number}
                     </span>
                     <Icon size={25} strokeWidth={1.7} className="text-[#0A4DA8]" aria-hidden="true" />
                   </div>
@@ -184,9 +182,8 @@ export default function PublicationsPage() {
           </div>
           <div>
             <p className="text-lg leading-8 text-slate-600">
-              Our intention is to connect exploration with application: ask meaningful questions,
-              examine available knowledge, test assumptions where possible, and communicate what
-              has been learned in a form others can use.
+              We connect exploration with application by asking meaningful questions, examining evidence,
+              challenging assumptions and communicating useful insights in an accessible form.
             </p>
             <Link
               href="/areas-of-focus#innovation-systems-thinking"
@@ -201,14 +198,14 @@ export default function PublicationsPage() {
       <section className="bg-[#050B33] text-white">
         <div className="mx-auto max-w-7xl px-6 py-20 text-center lg:px-8 lg:py-24">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#4FDCE8]">
-            Contribute a perspective
+            Engage with our publications
           </p>
           <h2 className="mx-auto mt-4 max-w-3xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Have research, an insight or an idea to share?
+            Have a question or perspective to discuss?
           </h2>
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-white/70">
-            We welcome thoughtful enquiries about knowledge sharing, research discussions and
-            collaboration.
+            Connect with Nexus Hub for editorial enquiries, research conversations and knowledge-sharing
+            collaborations.
           </p>
           <Link
             href="/contact?channel=publications"
