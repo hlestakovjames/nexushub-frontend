@@ -53,8 +53,8 @@ export default function IntroducingAssetPassPage() {
         </div>
       </header>
 
-      <section className="bg-[#050B33] px-6 pb-10 sm:pb-14" aria-label="AssetPass product visual">
-        <figure className="mx-auto max-w-7xl overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-black/20">
+      <section className="bg-white px-6 pb-10 pt-8 sm:pb-14 sm:pt-10" aria-label="AssetPass product visual">
+        <figure className="mx-auto max-w-7xl overflow-hidden rounded-2xl border border-slate-200 shadow-xl shadow-slate-900/10">
           <img
             src="https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png"
             alt="AssetPass digital workspace dashboard illustrating the platform's asset management environment"
