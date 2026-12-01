@@ -316,6 +316,45 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FEATURED PUBLICATION */}
+      <section className="bg-[#F5F2FF]">
+        <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+          <div className="grid overflow-hidden rounded-3xl bg-[#050B33] text-white shadow-xl lg:grid-cols-[1fr_1fr]">
+            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-14">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#4FDCE8]">
+                Featured publication · Products & Innovation
+              </p>
+              <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
+                Introducing AssetPass: Rethinking How We Manage Assets
+              </h2>
+              <p className="mt-5 max-w-xl leading-8 text-white/75">
+                Discover how AssetPass approaches asset identity, ownership, lifecycle visibility,
+                intelligence and responsible asset management.
+              </p>
+              <Link
+                href="/publications/introducing-assetpass"
+                className="mt-8 inline-flex w-fit items-center rounded-lg bg-[#4FDCE8] px-6 py-3 text-sm font-bold text-[#050B33] transition hover:bg-white"
+              >
+                Read the article <span className="ml-2" aria-hidden="true">→</span>
+              </Link>
+            </div>
+            <Link
+              href="/publications/introducing-assetpass"
+              aria-label="Read Introducing AssetPass: Rethinking How We Manage Assets"
+              className="group relative block min-h-[280px] overflow-hidden sm:min-h-[360px]"
+            >
+              <img
+                src="https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png"
+                alt="AssetPass digital workspace dashboard"
+                className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#050B33]/25 to-transparent" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* DISCOVER */}
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
