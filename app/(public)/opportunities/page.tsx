@@ -178,6 +178,15 @@ export default function OpportunitiesPage() {
               or participation requirements, deadlines where applicable, and an official contact or
               application route.
             </p>
+            <p className="mt-6 leading-7 text-slate-600">
+              For career, internship and attachment enquiries, contact our opportunities team directly.
+            </p>
+            <a
+              href="mailto:careers@nexushubgroup.co.ke"
+              className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#0A4DA8] transition hover:text-[#050B33]"
+            >
+              careers@nexushubgroup.co.ke <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>

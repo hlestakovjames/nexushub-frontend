@@ -48,6 +48,34 @@ const contactDetails = [
     href: 'mailto:support@nexushubgroup.co.ke',
     icon: 'email',
   },
+  {
+    type: 'Sales',
+    label: 'Discuss our services',
+    value: 'sales@nexushubgroup.co.ke',
+    href: 'mailto:sales@nexushubgroup.co.ke',
+    icon: 'email',
+  },
+  {
+    type: 'Partnerships',
+    label: 'Explore a partnership',
+    value: 'partnerships@nexushubgroup.co.ke',
+    href: 'mailto:partnerships@nexushubgroup.co.ke',
+    icon: 'email',
+  },
+  {
+    type: 'Projects',
+    label: 'Discuss a project',
+    value: 'projects@nexushubgroup.co.ke',
+    href: 'mailto:projects@nexushubgroup.co.ke',
+    icon: 'email',
+  },
+  {
+    type: 'Careers',
+    label: 'Career opportunities',
+    value: 'careers@nexushubgroup.co.ke',
+    href: 'mailto:careers@nexushubgroup.co.ke',
+    icon: 'email',
+  },
 ];
 
 function ContactIcon({ type }: { type: string }) {
