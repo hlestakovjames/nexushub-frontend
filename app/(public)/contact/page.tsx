@@ -37,7 +37,7 @@ const contactDetails = [
   {
     type: 'Email',
     label: 'Email us',
-    value: 'nexushubkenya@gmail.com',
+    value: 'info@nexushubgroup.co.ke',
     href: 'mailto:nexushubkenya@gmail.com',
     icon: 'email',
   },
