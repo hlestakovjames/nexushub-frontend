@@ -115,6 +115,30 @@ export default function Footer() {
                   <span className="break-all">support@nexushubgroup.co.ke</span>
                 </a>
               </li>
+              <li>
+                <a href="mailto:sales@nexushubgroup.co.ke" aria-label="Sales enquiries and quotations" className={`flex items-start gap-3 ${linkClass}`}>
+                  <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
+                  <span className="break-all">sales@nexushubgroup.co.ke</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:partnerships@nexushubgroup.co.ke" aria-label="Partnerships and collaborations" className={`flex items-start gap-3 ${linkClass}`}>
+                  <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
+                  <span className="break-all">partnerships@nexushubgroup.co.ke</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:projects@nexushubgroup.co.ke" aria-label="Project enquiries" className={`flex items-start gap-3 ${linkClass}`}>
+                  <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
+                  <span className="break-all">projects@nexushubgroup.co.ke</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:careers@nexushubgroup.co.ke" aria-label="Careers and opportunities" className={`flex items-start gap-3 ${linkClass}`}>
+                  <Mail size={17} className="mt-0.5 shrink-0 text-[#4FDCE8]" aria-hidden="true" />
+                  <span className="break-all">careers@nexushubgroup.co.ke</span>
+                </a>
+              </li>
             </ul>
             <Link
               href="/contact"
