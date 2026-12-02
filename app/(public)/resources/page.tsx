@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Digital & Innovation Resources |  title: "",
+  title: "Digital & Innovation Resources",
   description: "Explore resources and useful materials connected with technology, digital solutions, innovation, systems thinking and enterprise.",
   alternates: { canonical: "/resources" },
   openGraph: {
