@@ -2,81 +2,56 @@ import type { MetadataRoute } from 'next';
 
 const baseUrl = 'https://www.nexushubgroup.co.ke';
 
+/**
+ * Keep this list aligned with the routes that currently exist in app/(public).
+ * Do not add planned, removed, or placeholder URLs: a sitemap should only
+ * advertise pages that are intended to be publicly accessible and indexable.
+ *
+ * Dynamic project detail pages are intentionally omitted until their published
+ * slugs can be sourced from project data. Leadership profiles are included
+ * explicitly because their current slugs are generated in this route.
+ */
 const routes = [
   '/',
   '/about',
   '/about/our-story',
   '/about/mission-vision',
-  '/about/approach',
+  '/about/our-approach',
+  '/about/our-structure',
+  '/about/our-values',
   '/about/leadership',
-  '/about/team',
-  '/about/careers',
-
-  '/digital',
-  '/digital/services',
-  '/digital/services/software-development',
-  '/digital/services/web-development',
-  '/digital/services/mobile-app-development',
-  '/digital/services/digital-platforms',
-  '/digital/services/digital-transformation',
-  '/digital/services/ecommerce',
-  '/digital/services/systems-integration',
-  '/digital/services/technical-consulting',
-  '/digital/services/ui-ux-design',
-
-  '/business',
-  '/business/services',
-  '/business/solutions',
-  '/business/partnerships',
-
+  '/about/leadership/hlestakov-james',
+  '/about/leadership/raphael-ayoma',
+  '/areas-of-focus',
+  '/services',
+  '/products',
   '/projects',
+  '/publications',
   '/publications/introducing-assetpass',
-  '/blog',
-  '/news',
-
-  '/events-activities',
-  '/events-activities/events',
-  '/events-activities/events/upcoming',
-  '/events-activities/events/ongoing',
-  '/events-activities/events/past',
-  '/events-activities/events/categories',
-  '/events-activities/events/venues',
-  '/events-activities/activities',
-  '/events-activities/activities/upcoming',
-  '/events-activities/activities/ongoing',
-  '/events-activities/activities/past',
-  '/events-activities/activities/programmes',
-  '/events-activities/activities/participation',
-  '/events-activities/calendar',
-
+  '/events',
+  '/opportunities',
   '/resources',
-  '/resources/downloads',
-  '/resources/guides',
-  '/resources/documents',
-
-  '/platforms',
   '/contact',
   '/privacy',
   '/terms',
-];
+] as const;
 
-const priorityRoutes = new Set([
+const priorityRoutes = new Set<string>([
+  '/',
   '/about',
-  '/digital',
-  '/business',
+  '/areas-of-focus',
+  '/services',
+  '/products',
   '/projects',
-  '/blog',
-  '/news',
-  '/events-activities',
-  '/resources',
-  '/platforms',
+  '/publications',
+  '/events',
+  '/opportunities',
   '/contact',
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: route === '/' ? 1 : priorityRoutes.has(route) ? 0.8 : 0.6,
   }));
