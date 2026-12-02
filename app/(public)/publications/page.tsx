@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Technology, Innovation & Systems Thinking Insights | Nexus Hub",
+  description: "Read Nexus Hub publications on technology, digital transformation, systems thinking, research, innovation, business and creative communication.",
+  alternates: { canonical: "/publications" },
+  openGraph: {
+    title: "Technology, Innovation & Systems Thinking Insights | Nexus Hub",
+    description: "Read Nexus Hub publications on technology, digital transformation, systems thinking, research, innovation, business and creative communication.",
+    type: 'website',
+    url: "/publications",
+  },
+};
+
 import Link from 'next/link';
 import { ArrowUpRight, BookOpen, Compass, Lightbulb, Microscope, Network, PenLine } from 'lucide-react';
 
