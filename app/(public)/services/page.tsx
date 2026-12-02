@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Web, Mobile App & Branding Services in Kenya | Nexus Hub",
+  description: "Explore Nexus Hub services including website development, mobile application development, branding and graphic design for businesses and organisations.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Web, Mobile App & Branding Services in Kenya | Nexus Hub",
+    description: "Explore Nexus Hub services including website development, mobile application development, branding and graphic design for businesses and organisations.",
+    type: 'website',
+    url: "/services",
+  },
+};
+
 import Link from 'next/link';
 import { Code2, Smartphone, Palette, ArrowUpRight, Check } from 'lucide-react';
 
