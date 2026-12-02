@@ -7,7 +7,7 @@ const articleDescription =
   'Discover AssetPass, a digital platform being developed by Nexus Hub to connect asset identification, ownership, lifecycle management, intelligence and responsible asset exchange.';
 
 export const metadata: Metadata = {
-  title: `${articleTitle} | Nexus Hub`,
+  title: articleTitle,
   description: articleDescription,
   alternates: {
     canonical: 'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
