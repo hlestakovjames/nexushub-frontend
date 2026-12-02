@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Opportunities & Collaboration |  title: "",
+  title: "Opportunities & Collaboration",
   description: "Explore opportunities to participate, collaborate and connect with Nexus Hub’s developing projects, initiatives and areas of work.",
   alternates: { canonical: "/opportunities" },
   openGraph: {
