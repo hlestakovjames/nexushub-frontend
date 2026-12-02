@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Nexus Hub | Technology, Digital Solutions & Innovation",
+  description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Nexus Hub | Technology, Digital Solutions & Innovation",
+    description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+    type: 'website',
+    url: "/",
+  },
+};
+
 import Link from 'next/link';
 
 import AnimatedHero from '@/components/home/AnimatedHero';
