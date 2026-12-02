@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Projects & Digital Solutions",
+  description: "Explore selected Nexus Hub projects across digital systems, software development, business, media and community initiatives.",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    title: "Projects & Digital Solutions | Nexus Hub",
+    description: "Explore selected Nexus Hub projects across digital systems, software development, business, media and community initiatives.",
+    type: 'website',
+    url: "/projects",
+  },
+};
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { projectCategories, projectRecords } from '@/components/projects/project-data';

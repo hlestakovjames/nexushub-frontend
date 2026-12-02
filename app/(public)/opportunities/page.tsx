@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Opportunities & Collaboration",
+  description: "Explore opportunities to participate, collaborate and connect with Nexus Hub’s developing projects, initiatives and areas of work.",
+  alternates: { canonical: "/opportunities" },
+  openGraph: {
+    title: "Opportunities & Collaboration | Nexus Hub",
+    description: "Explore opportunities to participate, collaborate and connect with Nexus Hub’s developing projects, initiatives and areas of work.",
+    type: 'website',
+    url: "/opportunities",
+  },
+};
+
 import Link from 'next/link';
 import {
   ArrowUpRight,

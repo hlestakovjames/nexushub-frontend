@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Products & Innovation",
+  description: "Discover products developed within Nexus Hub, including AssetPass, a digital asset lifecycle platform currently in prototype development.",
+  alternates: { canonical: "/products" },
+  openGraph: {
+    title: "Products & Innovation | Nexus Hub",
+    description: "Discover products developed within Nexus Hub, including AssetPass, a digital asset lifecycle platform currently in prototype development.",
+    type: 'website',
+    url: "/products",
+  },
+};
+
 import Link from 'next/link';
 import { ArrowUpRight, Boxes, Compass, Layers3, RefreshCw, ShieldCheck } from 'lucide-react';
 
@@ -91,7 +105,7 @@ export default function ProductsPage() {
                     remain longer-term possibilities rather than promises of the initial product.
                   </p>
                 </div>
-                <div className="mt-7 flex flex-wrap items-center gap-4">\n                  <a href="https://assetpass.vercel.app" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#050B33] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#0A4DA8]">\n                    Visit AssetPass <ArrowUpRight size={17} aria-hidden="true" />\n                  </a>\n                  <span className="text-sm text-slate-500">One of the first digital products emerging from Nexus Hub.</span>\n                </div>
+                <div className="mt-7 flex flex-wrap items-center gap-4">\n                  <a href="https://assetpass.nexushubgroup.co.ke" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#050B33] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#0A4DA8]">\n                    Visit AssetPass <ArrowUpRight size={17} aria-hidden="true" />\n                  </a>\n                  <span className="text-sm text-slate-500">One of the first digital products emerging from Nexus Hub.</span>\n                </div>
               </div>
             </div>
           </article>

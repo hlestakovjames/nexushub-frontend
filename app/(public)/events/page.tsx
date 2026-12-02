@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Events & Activities",
+  description: "Discover events, programmes, activities and engagements connected with Nexus Hub’s technology, innovation, media and enterprise work.",
+  alternates: { canonical: "/events" },
+  openGraph: {
+    title: "Events & Activities | Nexus Hub",
+    description: "Discover events, programmes, activities and engagements connected with Nexus Hub’s technology, innovation, media and enterprise work.",
+    type: 'website',
+    url: "/events",
+  },
+};
+
 import Link from 'next/link';
 import { ArrowUpRight, CalendarDays, Handshake, MapPin, Megaphone, Users } from 'lucide-react';
 

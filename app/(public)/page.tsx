@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: { absolute: "Nexus Hub | Technology, Digital Solutions & Innovation" },
+  description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Nexus Hub | Technology, Digital Solutions & Innovation",
+    description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+    type: 'website',
+    url: "/",
+  },
+};
+
 import Link from 'next/link';
 
 import AnimatedHero from '@/components/home/AnimatedHero';
@@ -84,8 +98,8 @@ const applications = [
     description:
       'A planned participation and connection space for people, organisations, communities, projects and opportunities.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
   {
     code: 'APP-03',
@@ -94,8 +108,8 @@ const applications = [
     description:
       'A planned internal workspace for organisational operations, teams, projects, tasks and administration.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
   {
     code: 'APP-04',
@@ -114,8 +128,8 @@ const applications = [
     description:
       'A planned learning environment for courses, programmes, lessons and learner progress.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
 ];
 

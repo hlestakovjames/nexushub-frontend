@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: { absolute: "Contact Nexus Hub | Nairobi, Kenya" },
+  description: "Contact Nexus Hub in Nairobi, Kenya, for service enquiries, project discussions, partnerships, media and general enquiries.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact Nexus Hub | Nairobi, Kenya",
+    description: "Contact Nexus Hub in Nairobi, Kenya, for service enquiries, project discussions, partnerships, media and general enquiries.",
+    type: 'website',
+    url: "/contact",
+  },
+};
+
 import Link from 'next/link';
 import ContactEnquiryForm from '@/components/contact/ContactEnquiryForm';
 

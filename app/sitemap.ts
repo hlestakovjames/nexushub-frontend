@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { projectRecords } from '@/components/projects/project-data';
 
 const baseUrl = 'https://www.nexushubgroup.co.ke';
 
@@ -7,9 +8,8 @@ const baseUrl = 'https://www.nexushubgroup.co.ke';
  * Do not add planned, removed, or placeholder URLs: a sitemap should only
  * advertise pages that are intended to be publicly accessible and indexable.
  *
- * Dynamic project detail pages are intentionally omitted until their published
- * slugs can be sourced from project data. Leadership profiles are included
- * explicitly because their current slugs are generated in this route.
+ * Dynamic project detail pages are sourced from the published project records
+ * so the sitemap stays aligned with the portfolio data.
  */
 const routes = [
   '/',
@@ -50,7 +50,12 @@ const priorityRoutes = new Set<string>([
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((route) => ({
+  const allRoutes = [
+    ...routes,
+    ...projectRecords.map((project) => `/projects/${project.slug}`),
+  ];
+
+  return allRoutes.map((route) => ({
     url: `${baseUrl}${route}`,
     changeFrequency: 'monthly',
     priority: route === '/' ? 1 : priorityRoutes.has(route) ? 0.8 : 0.6,
