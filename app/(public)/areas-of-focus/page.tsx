@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Technology, Digital Solutions, Media & Enterprise | Nexus Hub",
+  description: "Explore Nexus Hub’s areas of focus: technology and digital solutions, innovation and systems thinking, media and creativity, and business and enterprise.",
+  alternates: { canonical: "/areas-of-focus" },
+  openGraph: {
+    title: "Technology, Digital Solutions, Media & Enterprise | Nexus Hub",
+    description: "Explore Nexus Hub’s areas of focus: technology and digital solutions, innovation and systems thinking, media and creativity, and business and enterprise.",
+    type: 'website',
+    url: "/areas-of-focus",
+  },
+};
+
 import Link from 'next/link';
 
 const focusAreas = [
