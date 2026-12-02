@@ -15,10 +15,7 @@ function escapeXml(value: string): string {
 export const revalidate = 3600;
 
 export async function GET() {
-  const latestPublication = publishedPublications[0];
-  const lastBuildDate = latestPublication
-    ? new Date(latestPublication.publishedAt).toUTCString()
-    : new Date().toUTCString();
+  const lastBuildDate = new Date().toUTCString();
 
   const items = publishedPublications
     .map((publication) => {
@@ -32,7 +29,7 @@ export async function GET() {
       <guid isPermaLink="true">${escapeXml(publication.canonicalUrl)}</guid>
       <description>${escapeXml(publication.description)}</description>
       <pubDate>${new Date(publication.publishedAt).toUTCString()}</pubDate>
-      <author>${escapeXml(publication.author)}</author>
+      <dc:creator>${escapeXml(publication.author)}</dc:creator>
       <category>${escapeXml(publication.category)}</category>${image}
     </item>`;
     })
@@ -41,7 +38,7 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:atom="http://www.w3.org/2005/Atom"
-  xmlns:media="http://search.yahoo.com/mrss/">
+  xmlns:media="http://search.yahoo.com/mrss/"\n  xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Nexus Hub Publications &amp; Insights</title>
     <link>${siteUrl}/publications</link>
