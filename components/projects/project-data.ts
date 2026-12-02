@@ -99,25 +99,25 @@ export const projectRecords: ProjectRecord[] = [
 export const projectCategories = [
   {
     name: 'Digital',
-    href: '/projects/digital',
+    href: '/projects#portfolio',
     description:
       'Technology projects covering software, websites, mobile applications, AI, ICT solutions, and digital transformation.',
   },
   {
     name: 'Business',
-    href: '/projects/business',
+    href: '/projects#portfolio',
     description:
       'Projects focused on consulting, partnerships, organizational development, business growth, and corporate initiatives.',
   },
   {
     name: 'Media',
-    href: '/projects/media',
+    href: '/projects#portfolio',
     description:
       'Projects across Nexus Hub TV, football, stories, voices, and media productions.',
   },
   {
     name: 'Community',
-    href: '/projects/community',
+    href: '/projects#portfolio',
     description:
       'Projects focused on health, education, social impact, outreach, and community development.',
   },
