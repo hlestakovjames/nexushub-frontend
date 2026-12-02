@@ -98,8 +98,8 @@ const applications = [
     description:
       'A planned participation and connection space for people, organisations, communities, projects and opportunities.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
   {
     code: 'APP-03',
@@ -108,8 +108,8 @@ const applications = [
     description:
       'A planned internal workspace for organisational operations, teams, projects, tasks and administration.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
   {
     code: 'APP-04',
@@ -128,8 +128,8 @@ const applications = [
     description:
       'A planned learning environment for courses, programmes, lessons and learner progress.',
     status: 'Planned application',
-    href: '/ecosystem',
-    action: 'Explore the ecosystem',
+    href: '/contact?channel=ecosystem',
+    action: 'Discuss this direction',
   },
 ];
 
