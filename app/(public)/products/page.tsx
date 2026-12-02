@@ -1,3 +1,17 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Products & Innovation | Nexus Hub",
+  description: "Discover products developed within Nexus Hub, including AssetPass, a digital asset lifecycle platform currently in prototype development.",
+  alternates: { canonical: "/products" },
+  openGraph: {
+    title: "Products & Innovation | Nexus Hub",
+    description: "Discover products developed within Nexus Hub, including AssetPass, a digital asset lifecycle platform currently in prototype development.",
+    type: 'website',
+    url: "/products",
+  },
+};
+
 import Link from 'next/link';
 import { ArrowUpRight, Boxes, Compass, Layers3, RefreshCw, ShieldCheck } from 'lucide-react';
 
