@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   },
   description:
     'Nexus Hub brings together technology, innovation, media and enterprise, empowering businesses through innovative digital solutions.',
+  alternates: {
+    types: {
+      'application/rss+xml': [
+        { url: '/feed.xml', title: 'Nexus Hub Publications & Insights RSS Feed' },
+      ],
+    },
+  },
 };
 
 export default function RootLayout({
