@@ -17,7 +17,9 @@ export const metadata: Metadata = {
     description: articleDescription,
     type: 'article',
     url: assetPassPublication.canonicalUrl,
-    images: [{ url: assetPassPublication.imageUrl!, alt: assetPassPublication.imageAlt ?? articleTitle }],
+    images: assetPassPublication.imageUrl
+      ? [{ url: assetPassPublication.imageUrl, alt: assetPassPublication.imageAlt ?? articleTitle }]
+      : [],
   },
 };
 
