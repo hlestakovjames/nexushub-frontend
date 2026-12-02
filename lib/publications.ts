@@ -17,19 +17,19 @@ export type PublicationRecord = {
  * Drafts and planned topics must not be included.
  */
 export const assetPassPublication: PublicationRecord = {
-    slug: 'introducing-assetpass',
-    title: 'Introducing AssetPass: Rethinking How We Manage Assets',
-    description:
-      'Discover AssetPass, a digital platform being developed by Nexus Hub to connect asset identification, ownership, lifecycle management, intelligence and responsible asset exchange.',
-    publishedAt: '2026-12-01T00:00:00.000Z',
-    category: 'Products & Innovation',
-    author: 'Nexus Hub',
-    canonicalUrl:
-      'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
-    imageUrl:
-      'https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png',
-    imageAlt: 'AssetPass digital workspace dashboard',
-    published: true,
+  slug: 'introducing-assetpass',
+  title: 'Introducing AssetPass: Rethinking How We Manage Assets',
+  description:
+    'Discover AssetPass, a digital platform being developed by Nexus Hub to connect asset identification, ownership, lifecycle management, intelligence and responsible asset exchange.',
+  publishedAt: '2026-12-01T00:00:00.000Z',
+  category: 'Products & Innovation',
+  author: 'Nexus Hub',
+  canonicalUrl:
+    'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
+  imageUrl:
+    'https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png',
+  imageAlt: 'AssetPass digital workspace dashboard',
+  published: true,
 };
 
 export const publications: PublicationRecord[] = [assetPassPublication];
