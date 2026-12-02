@@ -16,8 +16,7 @@ export type PublicationRecord = {
  * Add an entry here only when its article is publicly published.
  * Drafts and planned topics must not be included.
  */
-export const publications: PublicationRecord[] = [
-  {
+export const assetPassPublication: PublicationRecord = {
     slug: 'introducing-assetpass',
     title: 'Introducing AssetPass: Rethinking How We Manage Assets',
     description:
@@ -31,8 +30,9 @@ export const publications: PublicationRecord[] = [
       'https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png',
     imageAlt: 'AssetPass digital workspace dashboard',
     published: true,
-  },
-];
+};
+
+export const publications: PublicationRecord[] = [assetPassPublication];
 
 export const publishedPublications = publications
   .filter((publication) => publication.published)
