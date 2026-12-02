@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Contact Nexus Hub | Nairobi, Kenya",
+  title: { absolute: "Contact Nexus Hub | Nairobi, Kenya" },
   description: "Contact Nexus Hub in Nairobi, Kenya, for service enquiries, project discussions, partnerships, media and general enquiries.",
   alternates: { canonical: "/contact" },
   openGraph: {
