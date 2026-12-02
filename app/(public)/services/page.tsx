@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Web, Mobile App & Branding Services in Kenya |  title: "",
+  title: "Web, Mobile App & Branding Services in Kenya",
   description: "Explore Nexus Hub services including website development, mobile application development, branding and graphic design for businesses and organisations.",
   alternates: { canonical: "/services" },
   openGraph: {
