@@ -1,23 +1,23 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { assetPassPublication } from '@/lib/publications';
 
-const articleTitle = 'Introducing AssetPass: Rethinking How We Manage Assets';
-const articleDescription =
-  'Discover AssetPass, a digital platform being developed by Nexus Hub to connect asset identification, ownership, lifecycle management, intelligence and responsible asset exchange.';
+const articleTitle = assetPassPublication.title;
+const articleDescription = assetPassPublication.description;
 
 export const metadata: Metadata = {
   title: articleTitle,
   description: articleDescription,
   alternates: {
-    canonical: 'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
+    canonical: assetPassPublication.canonicalUrl,
   },
   openGraph: {
     title: articleTitle,
     description: articleDescription,
     type: 'article',
-    url: 'https://www.nexushubgroup.co.ke/publications/introducing-assetpass',
-    images: [{ url: 'https://raw.githubusercontent.com/hlestakovjames/nexushub-frontend/assetpass-article-hero/AssetPass%20Digital%20Workspace%20Dashboard.png', alt: 'AssetPass digital workspace dashboard' }],
+    url: assetPassPublication.canonicalUrl,
+    images: [{ url: assetPassPublication.imageUrl!, alt: assetPassPublication.imageAlt ?? articleTitle }],
   },
 };
 
