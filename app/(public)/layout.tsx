@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react';
 
+import ServiceWorkerRegistration from '@/components/pwa/ServiceWorkerRegistration';
+
 import Footer from '@/components/navigation/Footer';
 import FloatingWhatsApp from '@/components/navigation/FloatingWhatsApp';
 import ScrollReveal from '@/components/motion/ScrollReveal';
@@ -13,6 +15,7 @@ export default function PublicLayout({
 }) {
   return (
     <>
+      <ServiceWorkerRegistration />
       <GlobalNav />
       <ScrollReveal>
         <main>{children}</main>
