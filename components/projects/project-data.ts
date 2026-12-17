@@ -86,7 +86,7 @@ export const projectRecords: ProjectRecord[] = [
     relatedLinks: [
       {
         label: 'Visit KUHRSA',
-        href: 'https://kuhrsa.vercel.app',
+        href: 'https://kuhrsa.nexushubgroup.co.ke',
       },
       {
         label: 'Start a Digital Project',
