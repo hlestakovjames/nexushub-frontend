@@ -17,7 +17,7 @@ export default function NexusHubLogo({
     >
       <Image
         src="/images/brand/nexushub-logo.jpeg"
-        alt="Nexus Hub"
+        alt="Nexus Hub Group"
         width={size}
         height={size}
         className="rounded-full object-cover"
@@ -26,7 +26,7 @@ export default function NexusHubLogo({
 
       {showWordmark && (
         <span className="text-lg font-bold tracking-tight text-[#050B33]">
-          Nexus Hub
+          Nexus Hub Group
         </span>
       )}
     </div>
