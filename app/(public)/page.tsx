@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: { absolute: "Nexus Hub | Technology, Digital Solutions & Innovation" },
-  description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+  title: { absolute: "Nexus Hub Group | Technology, Digital Solutions & Innovation" },
+  description: "Nexus Hub Group brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Nexus Hub | Technology, Digital Solutions & Innovation",
-    description: "Nexus Hub brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
+    title: "Nexus Hub Group | Technology, Digital Solutions & Innovation",
+    description: "Nexus Hub Group brings together technology, innovation, media and enterprise, developing digital solutions, products and initiatives for businesses and organisations in Kenya.",
     type: 'website',
     url: "/",
   },
@@ -180,7 +180,7 @@ export default function HomePage() {
           </div>
           <div>
             <p className="text-lg leading-8 text-slate-600">
-              Nexus Hub brings technology, creativity, media and business together to develop solutions,
+              Nexus Hub Group brings technology, creativity, media and business together to develop solutions,
               build digital products, share ideas and create opportunities for collaboration.
             </p>
             <p className="mt-4 leading-7 text-slate-600">
@@ -188,7 +188,7 @@ export default function HomePage() {
               platform a clear purpose of its own.
             </p>
             <Link href="/about" className="mt-7 inline-flex font-bold text-[#0A4DA8] hover:text-[#050B33]">
-              Discover Nexus Hub <span className="ml-2" aria-hidden="true">→</span>
+              Discover Nexus Hub Group <span className="ml-2" aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function HomePage() {
               Different disciplines. Connected possibilities.
             </h2>
             <p className="mt-5 text-lg leading-8 text-slate-600">
-              These focus areas describe the wider interests and capabilities that shape the Nexus Hub vision.
+              These focus areas describe the wider interests and capabilities that shape the Nexus Hub Group vision.
             </p>
           </div>
 
@@ -266,7 +266,7 @@ export default function HomePage() {
                 Ideas put into practice.
               </h2>
               <p className="mt-5 text-lg leading-8 text-slate-600">
-                A look at selected digital projects and systems developed with organisations and initiatives.
+                A look at selected digital projects and systems developed by Nexus Hub Group with organisations and initiatives.
               </p>
             </div>
             <Link href="/projects" className="shrink-0 font-bold text-[#0A4DA8] hover:text-[#050B33]">
@@ -405,7 +405,7 @@ export default function HomePage() {
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-white/75">
             Whether you represent an organisation, have a project in mind, need a digital solution
-            or want to explore a collaboration, start a conversation with Nexus Hub.
+            or want to explore a collaboration, start a conversation with Nexus Hub Group.
           </p>
           <Link href="/contact" className="mt-9 inline-flex rounded-lg bg-[#4FDCE8] px-7 py-3.5 text-sm font-bold text-[#050B33] transition hover:bg-white">
             Contact Nexus Hub
