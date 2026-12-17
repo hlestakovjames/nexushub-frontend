@@ -3,10 +3,10 @@ import type { MetadataRoute } from 'next';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'Nexus Hub',
-    short_name: 'Nexus Hub',
+    name: 'Nexus Hub Group',
+    short_name: 'Nexus Hub Group',
     description:
-      'Nexus Hub brings together technology, innovation, media and enterprise.',
+      'Nexus Hub Group brings together technology, innovation, media and enterprise, empowering businesses through innovative digital solutions.',
     start_url: '/',
     scope: '/',
     display: 'standalone',
