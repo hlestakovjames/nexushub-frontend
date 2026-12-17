@@ -3,23 +3,23 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  applicationName: 'Nexus Hub',
+  applicationName: 'Nexus Hub Group',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'Nexus Hub',
+    title: 'Nexus Hub Group',
   },
   metadataBase: new URL('https://www.nexushubgroup.co.ke'),
   title: {
-    default: 'Nexus Hub | Technology, Innovation & Enterprise',
-    template: '%s | Nexus Hub',
+    default: 'Nexus Hub Group | Technology, Innovation & Enterprise',
+    template: '%s | Nexus Hub Group',
   },
   description:
-    'Nexus Hub brings together technology, innovation, media and enterprise, empowering businesses through innovative digital solutions.',
+    'Nexus Hub Group brings together technology, innovation, media and enterprise, empowering businesses through innovative digital solutions.',
   alternates: {
     types: {
       'application/rss+xml': [
-        { url: '/feed.xml', title: 'Nexus Hub Publications & Insights RSS Feed' },
+        { url: '/feed.xml', title: 'Nexus Hub Group Publications & Insights RSS Feed' },
       ],
     },
   },
