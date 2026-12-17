@@ -4,7 +4,7 @@ import { Mail, MapPin, Phone, ArrowUpRight } from 'lucide-react';
 import NexusHubLogo from '@/components/brand/NexusHubLogo';
 
 const exploreLinks = [
-  { label: 'About Nexus Hub', href: '/about' },
+  { label: 'About Nexus Hub Group', href: '/about' },
   { label: 'Services', href: '/services' },
   { label: 'Products & Innovations', href: '/products' },
   { label: 'Opportunities', href: '/opportunities' },
@@ -33,7 +33,7 @@ export default function Footer() {
           <div className="max-w-sm">
             <Link
               href="/"
-              aria-label="Nexus Hub home"
+              aria-label="Nexus Hub Group home"
               className="inline-flex rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4FDCE8] focus-visible:ring-offset-4 focus-visible:ring-offset-[#050B33]"
             >
               <NexusHubLogo size={52} showWordmark />
@@ -43,14 +43,14 @@ export default function Footer() {
               Empowering businesses through innovative digital solutions.
             </p>
             <p className="mt-4 text-sm leading-7 text-white/60">
-              Nexus Hub brings together technology, innovation, media and enterprise through
+              Nexus Hub Group brings together technology, innovation, media and enterprise through
               connected capabilities, digital solutions and developing initiatives.
             </p>
             <Link
               href="/about"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#4FDCE8] transition hover:text-white"
             >
-              Discover Nexus Hub <ArrowUpRight size={16} aria-hidden="true" />
+              Discover Nexus Hub Group <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
 
@@ -144,7 +144,7 @@ export default function Footer() {
               href="/contact"
               className="mt-7 inline-flex min-h-10 items-center justify-center rounded-lg bg-[#FFB84D] px-4 py-2 text-sm font-bold text-[#050B33] transition hover:bg-[#F59A52]"
             >
-              Contact Nexus Hub
+              Contact Nexus Hub Group
             </Link>
           </div>
         </div>
@@ -154,7 +154,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between lg:px-8">
-          <p>© {new Date().getFullYear()} Nexus Hub. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Nexus Hub Group. All rights reserved.</p>
           <p className="font-medium tracking-wide">Technology · Innovation · Media · Enterprise</p>
         </div>
       </div>
