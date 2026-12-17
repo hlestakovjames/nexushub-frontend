@@ -62,7 +62,7 @@ export default function GlobalNav() {
       <div className="mx-auto grid min-h-[76px] max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 sm:px-6 lg:px-8 xl:grid-cols-[auto_minmax(0,1fr)_auto] xl:gap-5">
         <Link
           href="/"
-          aria-label="Nexus Hub home"
+          aria-label="Nexus Hub Group home"
           className="flex w-fit shrink-0 items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0A4DA8] focus-visible:ring-offset-4"
         >
           <NexusHubLogo size={44} showWordmark />
@@ -113,7 +113,7 @@ export default function GlobalNav() {
 
           <div className="xl:hidden">
             <MobileGlobalNav
-              contextLabel="Nexus Hub"
+              contextLabel="Nexus Hub Group"
               contextItems={corporateNavigation}
               onMenuOpenChange={setIsMobileMenuOpen}
             />
