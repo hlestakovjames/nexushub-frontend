@@ -11,7 +11,7 @@ const slides = [
     description:
       "We design and develop digital experiences, platforms and software solutions that help turn ideas and requirements into practical outcomes.",
     image: "/images/hero/hero-digital.jpeg",
-    imageAlt: "Digital technology workspace representing Nexus Hub's technology capabilities",
+    imageAlt: "Digital technology workspace representing Nexus Hub Group's technology capabilities",
     imageLabel: "Technology that moves ideas forward",
     primaryLabel: "Explore our capabilities",
     primaryHref: "/services",
@@ -27,7 +27,7 @@ const slides = [
     image: "/images/business/Collaborative Team Dashboard Presentation.png",
     imageAlt: "Collaborative team reviewing a shared digital workspace",
     imageLabel: "Better outcomes through collaboration",
-    primaryLabel: "Discover Nexus Hub",
+    primaryLabel: "Discover Nexus Hub Group",
     primaryHref: "/about",
     secondaryLabel: "Start a conversation",
     secondaryHref: "/contact",
@@ -57,7 +57,7 @@ const slides = [
     imageLabel: "Creative thinking. Clear communication.",
     primaryLabel: "Explore our work",
     primaryHref: "/projects",
-    secondaryLabel: "Contact Nexus Hub",
+    secondaryLabel: "Contact Nexus Hub Group",
     secondaryHref: "/contact",
     accent: "#F59A52",
   },
@@ -91,7 +91,7 @@ export default function AnimatedHero() {
 
   return (
     <section
-      aria-label="Nexus Hub highlights"
+      aria-label="Nexus Hub Group highlights"
       aria-roledescription="carousel"
       className="relative overflow-hidden bg-[#050B33] text-white"
       onMouseEnter={() => setIsPaused(true)}
@@ -115,7 +115,7 @@ export default function AnimatedHero() {
       <div className="relative mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-6 py-16 sm:py-20 lg:grid-cols-[1fr_1.02fr] lg:px-8 lg:py-24">
         <div key={`copy-${activeIndex}`} className="hero-slide-copy relative z-10">
           <p className="text-xs font-extrabold uppercase tracking-[0.22em]" style={{ color: activeSlide.accent }}>
-            Nexus Hub <span className="mx-2 text-white/35">/</span> {activeSlide.eyebrow}
+            Nexus Hub Group <span className="mx-2 text-white/35">/</span> {activeSlide.eyebrow}
           </p>
 
           <h1 className="mt-7 max-w-2xl text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-[3.65rem]">
@@ -166,7 +166,7 @@ export default function AnimatedHero() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#050B33]/65 via-transparent to-transparent" />
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 text-white sm:p-7">
               <div>
-                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/70">Nexus Hub</p>
+                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/70">Nexus Hub Group</p>
                 <p className="mt-2 max-w-sm text-lg font-bold leading-snug sm:text-xl">{activeSlide.imageLabel}</p>
               </div>
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/40 bg-white/15 text-lg backdrop-blur-sm" aria-hidden="true">↗</span>
