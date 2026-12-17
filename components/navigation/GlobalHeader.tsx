@@ -13,7 +13,7 @@ export default function GlobalHeader() {
   return (
     <header className="border-b border-[#050A30]/10 bg-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" aria-label="Nexus Hub home">
+        <Link href="/" aria-label="Nexus Hub Group home">
           <NexusHubLogo size={42} />
         </Link>
 
